@@ -96,6 +96,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors)** - Zero-key hosted Streamable-HTTP MCP server (18 tools, 15 calls/hr free) and 19 x402 v2 Base/Polygon USDC endpoints covering DeFiLlama yield pool scans (`defi-yields`), pre-trade token safety (`token-verdict`), wallet audits, DEX trending, gas oracle, stablecoin peg stress, and prediction-market arbitrage.
 
 ## Security and Auditing
 
